@@ -4,6 +4,8 @@ To develop the Inventory management system you will need the following tools:
 - NPM (comes with the node.js installation)
 - An IDE for developing with JavaScript (VS Code is a good cross-platform suggestion)
 - [Yarn](https://yarnpkg.com/lang/en/docs/install/)
+- [Docker](https://docs.docker.com/engine/install/)
+- [Docker Compose](https://docs.docker.com/compose/install/)
 
 Installation instructions are available on the sites for each tool and depend on your operating system, e.g. node can be installed as an msi on a windows machine
 
@@ -34,3 +36,50 @@ Here's a list of useful tutorials to help new developers learn the technologies 
 - Redux: [Official Tutorial](https://redux.js.org/basics/basic-tutorial), [What is a Redux reducer?](https://daveceddia.com/what-is-a-reducer/)
 - Typescript: [Official Typescript docs](https://www.typescriptlang.org/docs/home.html), [React & Redux in TypeScript - Static Typing Guide](https://github.com/piotrwitek/react-redux-typescript-guide/blob/master/README.md)
 - React/Redux, JavaScript, CSS (and more): [freeCodeCamp Curriculum](https://www.freecodecamp.org/)
+
+## Starting the Inventory Management System for development
+
+
+### Local 
+
+First of all, you will need to clone the repository and navigate to the project directory:
+   ```bash
+   git clone git@github.com:ral-facilities/inventory-management-system.git
+   cd inventory-management-system
+   ```
+Run install all the dependancies
+   ```bash
+   yarn install
+   ```
+
+When switching branches you may need to run `yarn install` if the branch you are on has installed extra dependencies
+
+If you get errors about dependencies not being met, especially after switching branches, then this may be due to yarn having mismatching versions and getting stuck and unable to upgrade. This can usually be fixed by deleting the `node_modules` folder and running `yarn install` freshly 
+
+
+#### Starting Dev serve with Mock data (MSW)
+
+Create a inventory-management-system-settings.json file
+   ```bash
+   cp public/inventory-management-system-settings.example.json public/inventory-management-system-settings.json
+   ```
+Start the website
+   ```bash
+   yarn inventory-management-system
+   ```
+The website should now be running at http://localhost:3000.
+
+
+### Docker 
+
+#### Starting Dev serve with Mock data (MSW)
+
+
+Build and start the Docker containers:
+   ```bash
+   docker-compose up
+   ```
+   The website should now be running inside Docker at http://localhost:3000.
+
+
+
