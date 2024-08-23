@@ -163,7 +163,7 @@ The scigateway `setting.json` should look like this
    "auth-provider": null,
    "authUrl":""
 }
- 
+```
 
 
 
