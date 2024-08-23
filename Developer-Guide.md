@@ -1,3 +1,32 @@
+## Workflow
+1. Select a issue from the [IMS issues](https://github.com/ral-facilities/inventory-management-system/issues).
+1. Pull the latest version of the `develop` branch
+1. Create a branch from there called `#{insert label (e.g feature or bug)}/{insert general name of story}-#{story number}`
+1. Put the issue into `In Progress`
+1. Repeatedly during development:
+    1. Develop code/write tests
+    1. Ensure all tests pass
+    1. Run linter and fix issues
+    1. Commit - ideally, each commit message should have the issue number included, so that we can track the code related to resolving the issue
+    1. (optionally) push to origin
+1. Merge `origin/develop` into your feature branch.
+1. Run unit tests
+1. Check impact on coverage
+1. Run e2e tests
+1. Push to `origin`
+1. Make a pull request - the PR description should also point to the relevant issue
+1. Put the issue into `In Review`
+1. Get the pull request reviewed, if more work needs to be done go back to step 4.
+1. Wait for the automated build (if it exists, otherwise the reviewer should do these steps)
+1. Once a pull request is approved then it can be merged back into `origin/develop`
+1. Wait for the automated build for the merge in to `develop` to pass.
+1. Move the issue to `Done` and close the issue.
+
+## Branching Strategy
+When working on a new feature the branch should follow the naming convention `feature/{insert general name of story}-#{story number}`. This indicates it is new functionality as well as linking it to the story (for potential future requirement tracing)
+
+If working on a bug from a previous story then the branch should follow the pattern `bugfix/{general name of bug}-#{story/bug number}`.
+
 ## Required Tools
 To develop the Inventory management system you will need the following tools:
 - Node.js (https://nodejs.org/en/) - (LTS version at the time of writing is 20.17.0)
@@ -167,34 +196,7 @@ This should build the `main.js` on http://localhost:5001.
 }
 ```
 
-## Workflow
-1. Select a issue from the [IMS issues](https://github.com/ral-facilities/inventory-management-system/issues).
-1. Pull the latest version of the `develop` branch
-1. Create a branch from there called `#{insert label (e.g feature or bug)}/{insert general name of story}-#{story number}`
-1. Put the issue into `In Progress`
-1. Repeatedly during development:
-    1. Develop code/write tests
-    1. Ensure all tests pass
-    1. Run linter and fix issues
-    1. Commit - ideally, each commit message should have the issue number included, so that we can track the code related to resolving the issue
-    1. (optionally) push to origin
-1. Merge `origin/develop` into your feature branch.
-1. Run unit tests
-1. Check impact on coverage
-1. Run e2e tests
-1. Push to `origin`
-1. Make a pull request - the PR description should also point to the relevant issue
-1. Put the issue into `In Review`
-1. Get the pull request reviewed, if more work needs to be done go back to step 4.
-1. Wait for the automated build (if it exists, otherwise the reviewer should do these steps)
-1. Once a pull request is approved then it can be merged back into `origin/develop`
-1. Wait for the automated build for the merge in to `develop` to pass.
-1. Move the issue to `Done` and close the issue.
 
-## Branching Strategy
-When working on a new feature the branch should follow the naming convention `feature/{insert general name of story}-#{story number}`. This indicates it is new functionality as well as linking it to the story (for potential future requirement tracing)
-
-If working on a bug from a previous story then the branch should follow the pattern `bugfix/{general name of bug}-#{story/bug number}`.
 
 ## Common commands
 Here is a list of common commands used in development and a short description of what they do
