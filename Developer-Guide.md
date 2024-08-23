@@ -143,6 +143,30 @@ Start the website
 
 This should build the `main.js` on http://localhost:5001.
 
+#### Without authentication 
+
+Skip these step Start `ldap-jwt-auth (using docker-compose.yml)`
+Make sure that `AUTHENTICATION__ENABLED` to `false` IMS API
+The scigateway `setting.json` should look like this
+
+```bash
+
+{
+   "plugins": [
+     {
+      "name": "inventory-managment-system",
+      "src": "http://localhost:5001/main.js",
+      "enable": false,
+      "location": "main"
+     }
+   ],
+   "auth-provider": null,
+   "authUrl":""
+}
+ 
+
+
+
 
 
 
