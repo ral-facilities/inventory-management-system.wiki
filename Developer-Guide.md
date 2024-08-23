@@ -47,6 +47,11 @@ First of all, you will need to clone the repository and navigate to the project 
    git clone git@github.com:ral-facilities/inventory-management-system.git
    cd inventory-management-system
    ```
+Create a inventory-management-system-settings.json file
+   ```bash
+   cp public/inventory-management-system-settings.example.json public/inventory-management-system-settings.json
+   ```
+
 Run install all the dependancies
    ```bash
    yarn install
@@ -59,20 +64,33 @@ If you get errors about dependencies not being met, especially after switching b
 
 #### Starting Dev serve with Mock data (MSW)
 
-Create a inventory-management-system-settings.json file
-   ```bash
-   cp public/inventory-management-system-settings.example.json public/inventory-management-system-settings.json
-   ```
 Start the website
    ```bash
-   yarn inventory-management-system
+   yarn dev
    ```
 The website should now be running at http://localhost:3000.
+
+#### Starting the Dev serve with IMS API
+
+Start IMS API (using docker-compose.yml)
+ -  https://github.com/ral-facilities/inventory-management-system-api?tab=readme-ov-file#docker-setup
+ -  Make sure to set `AUTHENTICATION__ENABLED` to `false` as Scigateway (the parent application) deals with authentication 
+
+IMS API should be running http://localhost:8000. To check if it is running correctly you access the open api docs.
+ - http://localhost:8000/docs 
+
+Edit `apiUrl` in the `inventory-management-system-settings.json` to be 
+ - `'http://localhost:8000'`
+  
+Start the website
+   ```bash
+   yarn dev
+   ```
 
 
 ### Docker 
 
-#### Starting Dev serve with Mock data (MSW)
+#### Starting the Dev serve with Mock data (MSW)
 
 
 Build and start the Docker containers:
