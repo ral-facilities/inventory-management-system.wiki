@@ -76,7 +76,7 @@ The website should now be running at http://localhost:3000.
 
 Start IMS API (using docker-compose.yml)
  -  https://github.com/ral-facilities/inventory-management-system-api?tab=readme-ov-file#docker-setup
- -  Make sure to set `AUTHENTICATION__ENABLED` to `false` as Scigateway (the parent application) deals with authentication 
+ -  Make sure to set `AUTHENTICATION__ENABLED` set to `false` in the `.env` file as Scigateway (the parent application) deals with authentication 
 
 IMS API should be running http://localhost:8000. To check if it is running correctly you access the open api docs.
  - http://localhost:8000/docs 
@@ -101,7 +101,7 @@ The website should now be running at http://localhost:3000.
 
 Start IMS API (using docker-compose.yml)
  -  https://github.com/ral-facilities/inventory-management-system-api?tab=readme-ov-file#docker-setup
- -  Make sure to set `AUTHENTICATION__ENABLED` to `true` as Scigateway (the parent application) deals with authentication 
+ -  Make sure to set `AUTHENTICATION__ENABLED` set to `true` in the `.env` 
 
 IMS API should be running http://localhost:8000.
 
@@ -145,9 +145,11 @@ This should build the `main.js` on http://localhost:5001.
 
 #### Without authentication 
 
-Skip these step Start `ldap-jwt-auth (using docker-compose.yml)`
-Make sure that `AUTHENTICATION__ENABLED` to `false` IMS API
-The scigateway `setting.json` should look like this
+* Skip these step `Start ldap-jwt-auth (using docker-compose.yml)`
+
+* Make sure that `AUTHENTICATION__ENABLED` set to `false` in the `.env` in IMS API
+
+* The scigateway `setting.json` should look like this
 
 ```bash
 
