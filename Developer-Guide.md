@@ -86,7 +86,7 @@ Start IMS API (using docker-compose.yml)
 IMS API should be running http://localhost:8000. To check if it is running correctly you access the open api docs.
  - http://localhost:8000/docs 
 
-Edit `apiUrl` in the `inventory-management-system-settings.json` to be 
+Edit the `apiUrl` in the `inventory-management-system-settings.json` to be 
  - `'http://localhost:8000'`
 
 #### Local  
