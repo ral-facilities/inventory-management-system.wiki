@@ -1,5 +1,5 @@
 ## Required Tools
-To develop the Scigateway you will need the following tools:
+To develop the Inventory management system you will need the following tools:
 - Node.js (https://nodejs.org/en/) - (LTS version at the time of writing is 20.17.0)
 - NPM (comes with the node.js installation)
 - An IDE for developing with JavaScript (VS Code is a good cross-platform suggestion)
@@ -23,14 +23,14 @@ Note: if installing Node.js on Linux machines please read https://nodejs.org/en/
     - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - enhances VSCode git support
   - General:
     - [Code Coverage](https://marketplace.visualstudio.com/items?itemName=markis.code-coverage) - highlights uncovered lines of code in the editor
-- Useful [Atom](https://atom.io/) extensions:
-  - General:
-    - [highlight-selected](https://github.com/richrace/highlight-selected) - highlights the current selected word across the rest of the page
-    - [file-icons](https://github.com/file-icons/atom) - adds more file icons to make the file tree view easier to use
-    - [atom-ide-ui](https://github.com/facebookarchive/atom-ide-ui) - autocomplete, goto definition, hover-to-reveal, and more...
-    - [lcov-info](https://github.com/jacogr/atom-lcov-info) - highlights uncovered lines of code in the editor
-  - React development:
-    - [ide-typescript](https://github.com/atom/ide-typescript) - extra TypeScript support for atom-ide-ui including errors and warnings 
-    - [prettier-atom](https://github.com/prettier/prettier-atom) - can format files using Prettier
-    - [react](https://github.com/orktes/atom-react) - React support for Atom (e.g. syntax highlighting and auto-indentation)
-    - [language-typescript-react](https://github.com/deankevorkian/language-typescript-react) - there are some issues with the existing grammar so you may or may not need this
+
+## New developer tutorials
+
+Here's a list of useful tutorials to help new developers learn the technologies required:
+
+- Javascript: [Intro to Javascript](https://www.codecademy.com/learn/introduction-to-javascript), [Async Javascript](https://www.codecademy.com/learn/asynchronous-javascript), [JS Handbook](https://flaviocopes.com/page/ebooks/)
+- ES6 Javascript: [The ES6 Guide](https://flaviocopes.com/es6/)
+- React: [Official Tutorial](https://reactjs.org/tutorial/tutorial.html), [codecademy](https://www.codecademy.com/learn/react-101), [React Handbook](https://flaviocopes.com/page/ebooks/)
+- Redux: [Official Tutorial](https://redux.js.org/basics/basic-tutorial), [What is a Redux reducer?](https://daveceddia.com/what-is-a-reducer/)
+- Typescript: [Official Typescript docs](https://www.typescriptlang.org/docs/home.html), [React & Redux in TypeScript - Static Typing Guide](https://github.com/piotrwitek/react-redux-typescript-guide/blob/master/README.md)
+- React/Redux, JavaScript, CSS (and more): [freeCodeCamp Curriculum](https://www.freecodecamp.org/)
