@@ -167,6 +167,20 @@ This should build the `main.js` on http://localhost:5001.
 }
 ```
 
+## Common commands
+Here is a list of common commands used in development and a short description of what they do
+
+- `yarn dev` - start the development server that does hot reloading
+- `yarn build` - build the final bundled javascript
+- `yarn test` - run the tests and calculate the coverage
+- `yarn lint` - lint (and fix as much as possible) the typescript/javascript code
+- `yarn e2e` - run the end-to-end tests in a headless mode with mock data (useful for CI systems)
+- `yarn e2e:interactive` - run the end-to-end tests interactively with mock data (useful for debugging e2e tests)
+- `yarn e2e:api` - run the end-to-end tests in a headless mode using the api (useful for CI systems)
+- `yarn e2e:interactive:api` - run the end-to-end tests interactively using the api (useful for debugging e2e tests)
+
+More commands can be found in `package.json` - specifically in the `scripts` section
+
 
 
 
