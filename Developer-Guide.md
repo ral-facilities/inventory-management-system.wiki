@@ -38,10 +38,6 @@ Here's a list of useful tutorials to help new developers learn the technologies 
 - React/Redux, JavaScript, CSS (and more): [freeCodeCamp Curriculum](https://www.freecodecamp.org/)
 
 ## Starting the Inventory Management System for development
-
-
-### Local 
-
 First of all, you will need to clone the repository and navigate to the project directory:
    ```bash
    git clone git@github.com:ral-facilities/inventory-management-system.git
@@ -62,15 +58,26 @@ When switching branches you may need to run `yarn install` if the branch you are
 If you get errors about dependencies not being met, especially after switching branches, then this may be due to yarn having mismatching versions and getting stuck and unable to upgrade. This can usually be fixed by deleting the `node_modules` folder and running `yarn install` freshly 
 
 
-#### Starting Dev serve with Mock data (MSW)
 
+
+
+
+### Starting Dev serve with Mock data (MSW)
+#### Local
 Start the website
    ```bash
    yarn dev
    ```
+#### Docker 
+
+
+Build and start the Docker containers:
+   ```bash
+   docker-compose up
+   ```
 The website should now be running at http://localhost:3000.
 
-#### Starting the Dev serve with IMS API
+### Starting the Dev serve with IMS API
 
 Start IMS API (using docker-compose.yml)
  -  https://github.com/ral-facilities/inventory-management-system-api?tab=readme-ov-file#docker-setup
@@ -81,23 +88,25 @@ IMS API should be running http://localhost:8000. To check if it is running corre
 
 Edit `apiUrl` in the `inventory-management-system-settings.json` to be 
  - `'http://localhost:8000'`
-  
+
+#### Local  
 Start the website
    ```bash
    yarn dev
    ```
-
-
-### Docker 
-
-#### Starting the Dev serve with Mock data (MSW)
-
+#### Docker 
 
 Build and start the Docker containers:
    ```bash
    docker-compose up
    ```
-   The website should now be running inside Docker at http://localhost:3000.
+The website should now be running at http://localhost:3000.
+
+
+
+
+
+
 
 
 
