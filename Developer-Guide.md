@@ -57,11 +57,6 @@ When switching branches you may need to run `yarn install` if the branch you are
 
 If you get errors about dependencies not being met, especially after switching branches, then this may be due to yarn having mismatching versions and getting stuck and unable to upgrade. This can usually be fixed by deleting the `node_modules` folder and running `yarn install` freshly 
 
-
-
-
-
-
 ### Starting Dev serve with Mock data (MSW)
 #### Local
 Start the website
@@ -101,6 +96,52 @@ Build and start the Docker containers:
    docker-compose up
    ```
 The website should now be running at http://localhost:3000.
+
+### Starting IMS with Scigateway with authentication
+
+Start IMS API (using docker-compose.yml)
+ -  https://github.com/ral-facilities/inventory-management-system-api?tab=readme-ov-file#docker-setup
+ -  Make sure to set `AUTHENTICATION__ENABLED` to `true` as Scigateway (the parent application) deals with authentication 
+
+IMS API should be running http://localhost:8000.
+
+Edit the `apiUrl` in the `inventory-management-system-settings.json` to be 
+ - `'http://localhost:8000'`
+
+Start ldap-jwt-auth (using docker-compose.yml)
+ -  https://github.com/ral-facilities/ldap-jwt-auth?tab=readme-ov-file#docker-setup
+ -  For local setup you want to change port to 8001 so it doesn't clash with IMS API (change in docker-compose.yml)
+
+ldap-jwt-auth should be running http://localhost:8001.
+
+Start Scigateway(on react-18 branch `react-18-#1205`)
+ - https://github.com/ral-facilities/scigateway/wiki/Setting-up-a-dev-environment/_edit#starting-parent-app-development
+ - Make sure to copy over the `inventory-management-system-settings.json` to the public folder in scigateway
+ - In the `settings.json` change to these setting match the example below 
+
+```bash
+
+{
+   "plugins": [
+     {
+      "name": "inventory-managment-system",
+      "src": "http://localhost:5001/main.js",
+      "enable": false,
+      "location": "main"
+     }
+   ],
+   "auth-provider": "jwt",
+   "authUrl":"http://localhost:8001"
+}
+``` 
+Starting IMS 
+
+Start the website
+   ```bash
+   yarn bulid:preview
+   ```
+
+This should build the `main.js` on http://localhost:5001.
 
 
 
