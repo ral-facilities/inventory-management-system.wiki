@@ -1,5 +1,7 @@
 > [!NOTE]  
-> This page should match https://github.com/ral-facilities/ldap-jwt-auth/wiki/Release-Process. But with any changes specific to the front end. (Right now just `pyproject.toml` -> `package.json`).
+> This page should match https://github.com/ral-facilities/ldap-jwt-auth/wiki/Release-Process. But with any changes specific to the front end. Right now these changes are
+> - `pyproject.toml` -> `package.json`.
+> - Additional warnings on ensuring the correct branches on `End-to-End (with api)` are used.
 
 ## Branches
 
@@ -16,6 +18,8 @@ When it is time to release the following steps should be followed
 
 1. Update the version within the `package.json` following https://semver.org/
 2. Merge develop into the appropriate release branch
+> [!WARNING]  
+> The `End-to-End (with api)` tests on the CI should be checked and modified if necessary to ensure the appropriate ims-api branch is being used.
 3. Go to the GitHub Releases section and create a new release
    1. Creating a new tag of the version in the form `vX.Y.Z`
    2. Select the release branch as the target and click `Generate release notes` (Then modify as appropriate)
@@ -46,6 +50,8 @@ This will trigger the `release-build` action that will generate and push a new D
 6. Create a PR to merge the release branch back into `develop`
 > [!CAUTION]  
 > **DO NOT delete the release branch after merging the PR.**
+> [!WARNING]  
+> The `End-to-End (with api)` tests on the CI should be checked and modified if necessary to ensure the appropriate ims-api branch is being used.
 
 ## Notes
 ### Dependabot Docker image and GitHub Action PR updates
