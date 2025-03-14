@@ -50,6 +50,7 @@ This will trigger the `release-build` action that will generate and push a new D
 6. Create a PR to merge the release branch back into `develop`
 > [!CAUTION]  
 > **DO NOT delete the release branch after merging the PR.**
+
 > [!WARNING]  
 > The `End-to-End (with api)` tests on the CI should be checked and modified if necessary to ensure the appropriate ims-api branch is being used.
 
