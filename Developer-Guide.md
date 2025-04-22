@@ -44,7 +44,7 @@ Note: if installing Node.js on Linux machines please read https://nodejs.org/en/
 
 - React Dev Tools extension: [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/react-devtools/)
 - Redux Dev Tools extension: http://extension.remotedev.io/
-- Interactive e2e testing tools: [Putty](https://www.putty.org/), [Xming and XLaunch](https://sourceforge.net/projects/xming/)
+- Interactive e2e testing tools: [PuTTY and PuTTYgen](https://www.putty.org/), [Xming and XLaunch](https://sourceforge.net/projects/xming/)
 - Useful VSCode extensions:
   - JavaScript development:
     - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) - displays eslint errors in the editor
