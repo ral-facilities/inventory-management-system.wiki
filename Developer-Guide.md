@@ -44,6 +44,7 @@ Note: if installing Node.js on Linux machines please read https://nodejs.org/en/
 
 - React Dev Tools extension: [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) [Firefox](https://addons.mozilla.org/en-GB/firefox/addon/react-devtools/)
 - Redux Dev Tools extension: http://extension.remotedev.io/
+- Interactive e2e testing tools: [Putty](https://www.putty.org/), [Xming and XLaunch](https://sourceforge.net/projects/xming/)
 - Useful VSCode extensions:
   - JavaScript development:
     - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) - displays eslint errors in the editor
@@ -54,6 +55,34 @@ Note: if installing Node.js on Linux machines please read https://nodejs.org/en/
     - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - enhances VSCode git support
   - General:
     - [Code Coverage](https://marketplace.visualstudio.com/items?itemName=markis.code-coverage) - highlights uncovered lines of code in the editor
+
+## E2E interactive Testing
+### Initial Configuration
+#### PuTTYgen
+- Generate a public/private key pair with default parameters (RSA, 2048 bits), saving both public and private keys.
+- Copy the public key to your VM, under `.ssh/authorized_keys` in the format `ssh-rsa PUBLIC_KEY rsa-key-YYYYMMDD` filling in the rsa-key-date from the Comment in the key file.
+#### PuTTY
+- Under the category: **Session**, under `host name` enter `your-fed-id@VM-IP-ADDRESS`
+- Under the category: **Connection -> SSH -> X11**, make sure that `Enable X11 forwarding` is enabled.
+- Under the category: **Connection -> SSH -> Auth -> Credentials**, add your private key (from the PuttyGen step).
+- Return to category: **Session**, under `Saved Sessions` enter a name to save your VM settings as (i.e Dev VM) and press Save.
+
+**IMPORTANT**: Make sure to always select the saved session settings and press load whenever starting up Putty.
+### Usage
+#### XLaunch
+- Open XLaunch, and select **Multiple Windows** and continue.
+- Select Start no client and continue.
+- Select Disable Server Access Control and continue.
+![image](https://github.com/user-attachments/assets/e2d63f6a-c8b8-479e-aeec-bddc77603371)
+- Select Finish
+#### PuTTY
+- Load Saved session settings and select open.
+#### IDE
+- Return to your IDE, connect to your VM, and open the terminal.
+- enter `export DISPLAY=localhost:10.0`, or any other unused localhost
+- run `xeyes` to make sure everything is working (should open a new window).
+
+You can now run interactive tests with `yarn:e2e:interactive` and `yarn:e2e:interactive:api`
 
 ## New developer tutorials
 
