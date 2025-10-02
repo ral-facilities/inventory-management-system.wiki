@@ -182,7 +182,7 @@ Start Scigateway(on react-18 branch `react-18-#1205`)
 {
    "plugins": [
      {
-      "name": "inventory-managment-system",
+      "name": "inventory-management-system",
       "src": "http://localhost:5001/main.js",
       "enable": true,
       "location": "main"
