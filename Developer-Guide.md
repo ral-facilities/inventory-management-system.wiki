@@ -196,7 +196,7 @@ Starting IMS
 
 Start the website
    ```bash
-   yarn bulid:preview
+   yarn preview:build
    ```
 
 This should build the `main.js` on http://localhost:5001.
@@ -216,7 +216,7 @@ This should build the `main.js` on http://localhost:5001.
      {
       "name": "inventory-managment-system",
       "src": "http://localhost:5001/main.js",
-      "enable": false,
+      "enable": true,
       "location": "main"
      }
    ],
