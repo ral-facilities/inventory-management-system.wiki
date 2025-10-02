@@ -175,7 +175,7 @@ ldap-jwt-auth should be running http://localhost:8001.
 Start Scigateway(on react-18 branch `react-18-#1205`)
  - https://github.com/ral-facilities/scigateway/wiki/Setting-up-a-dev-environment/_edit#starting-parent-app-development
  - Make sure to copy over the `inventory-management-system-settings.json` to the public folder in scigateway
- - In the `settings.json` change to these setting match the example below 
+ - In the `settings.json` change the plugins, auth-provider and authUrl settings match the example below 
 
 ```bash
 
@@ -184,7 +184,7 @@ Start Scigateway(on react-18 branch `react-18-#1205`)
      {
       "name": "inventory-managment-system",
       "src": "http://localhost:5001/main.js",
-      "enable": false,
+      "enable": true,
       "location": "main"
      }
    ],
