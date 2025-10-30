@@ -225,7 +225,31 @@ This should build the `main.js` on http://localhost:5001.
 }
 ```
 
+## Using Authorisation with the Inventory Management System
 
+IMS utilises authorisation to enable extra functionality for `privileged` (currently just `admin`) users. A banner is shown to users if they are currently a privileged role.
+
+The extra functionality of an admin includes 
+- Creating and deleting units and usage statuses
+- Ability to bypass rules when creating, editing, deleting or moving items.
+
+
+During development, you can enable admin functionality using several different methods. The available options are outlined below.
+
+### Via the toggle in development mode
+
+A `Privileged user` toggle is available in development mode (positioned in the top right of the screen), which switches between an `admin` and `default` user.
+
+
+### Using `ldap-jwt-auth`
+
+By following the instructions in ldap-jwt-auth [here](https://github.com/ral-facilities/ldap-jwt-auth?tab=readme-ov-file#how-to-add-or-remove-a-user-from-the-system), you can create an `admin` user, and then generate an access token which contains a privileged role. Following this you can then either
+
+a) Follow the Scigateway setup instructions [above](https://github.com/ral-facilities/ldap-jwt-auth?tab=readme-ov-file#how-to-add-or-remove-a-user-from-the-system) and login with the admin credentials specified.
+
+b) Follow the IMS API setup instructions [above](https://github.com/ral-facilities/ldap-jwt-auth?tab=readme-ov-file#how-to-add-or-remove-a-user-from-the-system) and use the generated access token.
+
+This will grant you privileged functionality in the Inventory Management System.
 
 ## Common commands
 Here is a list of common commands used in development and a short description of what they do
