@@ -56,7 +56,7 @@ yarn why qs -R
    │  └─ @cypress/request@npm:3.0.9 (via npm:^3.0.9)
    │     └─ qs@npm:6.14.0 (via npm:6.14.0)
 ```
-Indicates that `qs` is being pinned to `6.14.0` by `@cypress/request` which is in turn pinned by `cypress` so to update this anyfurther, Cypress actually needs to be upgraded (in this case to v15).
+Indicates that `qs` is being pinned to `6.14.0` by `@cypress/request` which is in turn pinned by `cypress` so to update this any further, Cypress needs to be upgraded (in this case to v15).
 
 ## 4. Making releases (If needed)
 See [Release Process](Release-Process) for the release process.
