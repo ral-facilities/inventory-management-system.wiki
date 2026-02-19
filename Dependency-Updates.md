@@ -59,4 +59,4 @@ yarn why qs -R
 Indicates that `qs` is being pinned to `6.14.0` by `@cypress/request` which is in turn pinned by `cypress` so to update this anyfurther, Cypress actually needs to be upgraded (in this case to v15).
 
 ## 4. Making releases (If needed)
-See (Release Process)[Release-Process] for the release process.
+See [Release Process](Release-Process) for the release process.
