@@ -16,7 +16,7 @@ Currently Renovate is configured to run on both `main` and `develop` branches an
 
 Note that security vulnerabilities of subdependencies are not automatically fixed by renovate. Instead we rely on Github's Security tab and using dependabot to create lockfile updates or manually applying them ourselves. (See below)
 
-## Merging
+## Merging package updates
 1. Check the PR itself - Treat it as a normal code review, but pay particular attention to the changelog listed (Sometimes you may have to go looking at the packages repo to find a proper changelog). You may also want to tell the PR to rebase by ticking the checkbox if it has been a while, or you think other updates may have been merged recently that could effect it.
 2. Check the CI - Does it pass on its own? If it doesnt and its just snapshots update the snapshots. Otherwise for more major versions try and find a migration guide and follow it.
 3. Run it locally - For very minor updates seeing the CI passes can be enough, especially for Github actions PRs. Others we recommend running locally after pulling and doing a `yarn install` to ensure everything is working.
