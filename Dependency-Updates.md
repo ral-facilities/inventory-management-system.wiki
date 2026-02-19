@@ -35,7 +35,7 @@ yarn why <package> -R
 ```
 To learn more about where a package has been included from. If they root dependencies are found in the `devDependencies` in the `package.json` then they will only be installed during development and so do not effect production.
 
-Even if a package is present in the `dependencies` and so does get used in production, many may not effect it. It is a judement call of whether you believe it does or not by looking at the specific details of the vulnerability. E.g. If it is a vulnerability caused by server side rendering, and we dont use it, then it doesnt effect production. If unsure it is best to consult with others to determine or else treat it as effecting production anyway.
+Even if a package is present in the `dependencies` and so does get used in production, many may not effect it. It is a judement call of whether you believe it does or not by looking at the specific details of the vulnerability. E.g. If it is a vulnerability of server side rendering, and we dont use it, then it doesnt effect production. If unsure it is best to consult with others to determine or else treat it as effecting production anyway.
 
 ## 3. Determining if an immediate release is needed
 If the update doesnt effect production, then any change can be safely merged to `develop`. Being merged into `main` is optional. For those that are thought to effect production it is a judgement call on how severe it is. Those with minimal impact can be delayed to the next planned release otherwise they should be released immediately. Again if unsure its best to be safe.
